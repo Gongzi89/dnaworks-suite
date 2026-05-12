@@ -61,7 +61,7 @@ ipywidgets >= 8.0
 
 ```bash
 # 克隆仓库
-git clone https://github.com/YOUR_USERNAME/dnaworks-suite.git
+git clone https://github.com/Gongzi89/dnaworks-suite.git
 cd dnaworks-suite
 
 # 安装依赖（仅需标准库 + ipywidgets）
