@@ -1,0 +1,9 @@
+# Core (必需)
+jupyterlab>=4.0
+ipywidgets>=8.0
+
+# Optional: CodonTransformer AI模型
+# 需要 Python 3.11（Python 3.13 暂不兼容）
+# CodonTransformer>=1.6
+# torch>=2.0
+# transformers>=4.30

@@ -1,0 +1,26 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+dist/
+build/
+.env
+.venv/
+env/
+
+# Jupyter
+.ipynb_checkpoints/
+*.ipynb_checkpoints
+
+# Output files
+*_result.txt
+mrna_design_result.txt
+dnaworks_result.txt
+
+# macOS
+.DS_Store
+
+# Models (CodonTransformer weights, large files)
+*.bin
+*.safetensors
+models/
